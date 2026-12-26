@@ -52,6 +52,6 @@ Or open https://media.maheskanoko.com/monitor → Inspect / icon name check.
 | File | URL |
 |------|-----|
 | `REV_NEXA_BANNER_FM.gif` | `https://nexa-roleplay-official.github.io/nexa-assets/REV_NEXA_BANNER_FM.gif` |
-| `Loadscreen_MainRp_2.gif` | `https://raw.githubusercontent.com/Main-Roleplay-Indonesia/mri-assets/main/Loadscreen_MainRp_2.gif` |
+| `Loadscreen_MainRp_2.gif` | `https://main-roleplay-indonesia.github.io/mri-assets/Loadscreen_MainRp_2.gif` |
 
 `Loadscreen_MainRp_2.gif` is the MRI `banner_connecting` asset. It is hosted here because the Discord attachment URL is signed and expires. These banners are separate from the inventory imagepath.

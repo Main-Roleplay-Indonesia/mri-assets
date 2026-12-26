@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Buku Tambang MAIN">
+  <defs>
+    <linearGradient id="cover" x2="1" y2="1">
+      <stop stop-color="#45634c"/>
+      <stop offset="1" stop-color="#193329"/>
+    </linearGradient>
+  </defs>
+  <path d="M35 24h174a13 13 0 0 1 13 13v185a12 12 0 0 1-12 12H35a13 13 0 0 1-13-13V37a13 13 0 0 1 13-13z" fill="#b49661" stroke="#342d22" stroke-width="7"/>
+  <path d="M38 25h170a8 8 0 0 1 8 8v181a7 7 0 0 1-7 7H38z" fill="url(#cover)" stroke="#17271e" stroke-width="7"/>
+  <path d="M41 28v192" stroke="#aa8d57" stroke-width="8"/>
+  <rect x="57" y="43" width="141" height="159" rx="3" fill="none" stroke="#bfa46c" stroke-width="3"/>
+  <path d="M85 95l27-22 19 16 30-24 22 30-20 16-18-16-21 19-17-15-23 17z" fill="#c5ad73"/>
+  <path d="M97 100l19-16 17 15 27-22 11 16-20-14-20 25-17-14z" fill="#e9d8a9"/>
+  <path d="M73 131h109M87 142h81" stroke="#bfa46c" stroke-width="2"/>
+  <text x="127" y="165" text-anchor="middle" fill="#f3e3b4" font-family="Arial,sans-serif" font-size="19" font-weight="bold" letter-spacing="2">TAMBANG</text>
+  <text x="127" y="185" text-anchor="middle" fill="#c9b275" font-family="Arial,sans-serif" font-size="11" font-weight="bold" letter-spacing="3">MAIN</text>
+</svg>

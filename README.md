@@ -64,3 +64,5 @@ Or open https://media.maheskanoko.com/monitor → Inspect / icon name check.
 ### Rob Run inventory icons
 
 The 26 `inv/rr_*.png` items have actual item artwork, also published as `rr_*_v2.png` to avoid stale browser/CDN caches. Existing project inventory artwork is reused; mask, drone, headphones, perfume, speaker and sculpture are generated illustrations. `mri-resources` uses local versioned copies so icon visibility does not depend on CDN deployment timing.
+
+Mining icons: the full mineral catalog also ships locally in `mri-resources` and is mapped by `ox_inventory/data/mining_icons.json`. The 12 previously absent mineral illustrations (coal, flint, sulfur, beryl, garnet, emerald, corundum, pink sapphire, ruby, amethyst, graphite and diamond) are generated artwork. Existing Hematite, Pyrite and Malachite artwork is reused.

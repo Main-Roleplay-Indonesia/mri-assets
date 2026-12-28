@@ -4,6 +4,11 @@ Source repo for Nexa static files.
 
 ## Inventory icons (ox_inventory)
 
+Mineral refresh: `blue_diamond`, `clear_crystal`, `purple_quartz`, and `quartz_crystal`
+have matching canonical and `_v2.png` files in `inv/`. These match the bundled inventory
+icons in mri-resources. Inventory prefers its bundled versions for these four items so
+legacy per-item image metadata or a stale CDN response cannot show the old artwork.
+
 **Do not hardcode full CDN / GitHub URLs in `items.lua`.**  
 Items only store a **filename**; ox resolves it via convar.
 

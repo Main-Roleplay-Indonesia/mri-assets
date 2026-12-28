@@ -60,3 +60,7 @@ Or open https://media.maheskanoko.com/monitor → Inspect / icon name check.
 | `Loadscreen_MainRp_2.gif` | `https://main-roleplay-indonesia.github.io/mri-assets/Loadscreen_MainRp_2.gif` |
 
 `Loadscreen_MainRp_2.gif` is the MRI `banner_connecting` asset. It is hosted here because the Discord attachment URL is signed and expires. These banners are separate from the inventory imagepath.
+
+### Rob Run inventory icons
+
+The 26 `inv/rr_*.png` items have actual item artwork, also published as `rr_*_v2.png` to avoid stale browser/CDN caches. Existing project inventory artwork is reused; mask, drone, headphones, perfume, speaker and sculpture are generated illustrations. `mri-resources` uses local versioned copies so icon visibility does not depend on CDN deployment timing.
